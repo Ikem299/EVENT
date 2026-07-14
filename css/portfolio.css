@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+
+/* nav  */
+nav {
+    height: 90px;
+    width: 100%;
+    background-color: #1a1a2e;
+    /* z-index: 1000; */
+    /* position: fixed; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+}
+
+.logo {
+    color: white;
+    letter-spacing: 12px;
+    font-size: 20px;
+}
+
+.nav-link a {
+    text-decoration: none;
+    font-size: 1.2rem;
+    color: white;
+    padding: 0.5rem 0.5rem;
+}
+
+.nav-link a:hover {
+    color: rgb(248, 53, 53);
+}
+
+/* portfolio  */
+
+.portfolio-container{
+    width: 100%;
+    height: 600px;
+    background-color: white;
+}
+
+.portfolio-header{
+    text-align: center;
+    margin-bottom: 2rem;
+    padding-top: 1rem;
+}
+.portfolio-header h2{
+    font-size: 2rem;
+    font-weight: 700;
+}
+.portfolio-header p{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1.2rem;
+}
+.portfolio-image img{
+    width: 400px;
+     height: 350px;
+     object-fit: cover;
+     object-position: center;
+     margin: 1rem 1rem;
+}
+.portfolio {
+    display: flex;
+    margin-left: 2rem;
+    font-weight: 800;
+
+}
+.portfolio h3{
+    font-size: 2rem;
+    padding-left: 2rem;
+}
+.portfolio p{
+    padding-left: 2rem;
+    margin-bottom: 1rem;
+}
+
+/* footer section  */
+
+.footer-container{
+    width: 100%;
+    height: 300px;
+    background-color: #1a1a2e;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 2rem 3rem;
+    padding-top: 2rem;
+    font-size: 1.3rem;
+}
+
+.footer-content{
+    font-weight: 600;
+    font-size: 1.3rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+.footer-content h2{
+  color: rgb(248, 53, 53);
+  padding: 1rem;
+}
+
+.footer-quick h3{
+     padding: 1rem;
+     color: rgb(248, 53, 53);
+}
+.footer-quick ul a{
+    text-decoration: none;
+    color: white;
+    padding-left: 2rem;
+}
+.footer-quick ul a:hover {
+    color: rgb(248, 53, 53);
+}
+.footer-quick ul {
+    list-style-type: none;
+}
+
+.footer-inbox h3{
+    color: rgb(248, 53, 53);
+    padding: 1rem
+    
+}
+
+.footer-inbox p{
+    margin-bottom: 0.6rem;
+}
+
+.footer-socials h3{
+    color: rgb(248, 53, 53);
+    padding: 1rem;
+}
+.footer-socials p{
+    padding-left: 2rem; 
+}
+
+/* end of footer */
+
+
+
+
